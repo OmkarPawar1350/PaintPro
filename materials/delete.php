@@ -1,0 +1,20 @@
+<?php
+require_once __DIR__ . "/../config/db.php";
+
+if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['material_id'])) {
+    $material_id = (int)$_POST['material_id'];
+
+    $stmt = $conn->prepare("DELETE FROM materials WHERE material_id = ?");
+    $stmt->bind_param("i", $material_id);
+
+    if ($stmt->execute()) {
+        header("Location: list.php?deleted=1");
+        exit;
+    } else {
+        header("Location: list.php?error=delete_failed");
+        exit;
+    }
+} else {
+    header("Location: list.php");
+    exit;
+}
