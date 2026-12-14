@@ -144,13 +144,13 @@ server {
 
 ### 4. First Login & Setup
 
-1. Visit `https://your-domain.com/paintpro/login.php`
+1. Visit `https://paintproai.page.gd/paintpro/login.php`
 2. Default credentials: `admin` / `admin123`
-3. **Run migration**: `https://your-domain.com/paintpro/migrate_multiuser.php`
+3. **Run migration**: `https://paintproai.page.gd/paintpro/migrate_multiuser.php`
    - Enter business name → Click "Run Setup"
    - Click "Delete Demo Accounts"
 4. **DELETE `migrate_multiuser.php`** from server
-5. Create your account at `/paintpro/signup.php`
+5. Create your account at `https://paintproai.page.gd/paintpro/login.php`
 
 ---
 
