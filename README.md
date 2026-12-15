@@ -2,7 +2,7 @@
 
 A complete business management system for painting contractors with AI-powered cost prediction.
 
-**Stack**: PHP 8+ • MySQL 8+ • Bootstrap 5 • Custom Glassmorphism Design • Python ML (optional)
+**Stack**: PHP 8+ • MySQL 8+ • Bootstrap 5 • Custom Glassmorphism Design • Python 
 
 ---
 
